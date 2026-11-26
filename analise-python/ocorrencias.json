@@ -1,0 +1,1657 @@
+{
+  "elevadores": [
+    {
+      "id": "EL-101",
+      "predio": "Hospital Santa Clara",
+      "endereco": "Av. Paulista, 1200",
+      "regiao": "Centro",
+      "tipoPredio": "HOSPITAL",
+      "cliente": "Rede Santa Clara",
+      "modelo": "Gen2 Comfort",
+      "unicoDoPredio": false
+    },
+    {
+      "id": "EL-102",
+      "predio": "Hospital Santa Clara",
+      "endereco": "Av. Paulista, 1200",
+      "regiao": "Centro",
+      "tipoPredio": "HOSPITAL",
+      "cliente": "Rede Santa Clara",
+      "modelo": "Gen2 Life",
+      "unicoDoPredio": false
+    },
+    {
+      "id": "EL-205",
+      "predio": "Edifício Aurora",
+      "endereco": "R. Augusta, 455",
+      "regiao": "Centro",
+      "tipoPredio": "RESIDENCIAL",
+      "cliente": "Condomínio Aurora",
+      "modelo": "Gen2 Flex",
+      "unicoDoPredio": true
+    },
+    {
+      "id": "EL-310",
+      "predio": "Torre Faria Lima",
+      "endereco": "Av. Faria Lima, 3000",
+      "regiao": "Oeste",
+      "tipoPredio": "COMERCIAL",
+      "cliente": "FL Empreendimentos",
+      "modelo": "SkyRise",
+      "unicoDoPredio": false
+    },
+    {
+      "id": "EL-311",
+      "predio": "Torre Faria Lima",
+      "endereco": "Av. Faria Lima, 3000",
+      "regiao": "Oeste",
+      "tipoPredio": "COMERCIAL",
+      "cliente": "FL Empreendimentos",
+      "modelo": "SkyRise",
+      "unicoDoPredio": false
+    },
+    {
+      "id": "EL-420",
+      "predio": "Shopping Vila Sul",
+      "endereco": "Av. Interlagos, 800",
+      "regiao": "Sul",
+      "tipoPredio": "SHOPPING",
+      "cliente": "Vila Sul Malls",
+      "modelo": "Gen2 Comfort",
+      "unicoDoPredio": false
+    },
+    {
+      "id": "EL-421",
+      "predio": "Shopping Vila Sul",
+      "endereco": "Av. Interlagos, 800",
+      "regiao": "Sul",
+      "tipoPredio": "SHOPPING",
+      "cliente": "Vila Sul Malls",
+      "modelo": "Escada Rolante NCE",
+      "unicoDoPredio": false
+    },
+    {
+      "id": "EL-530",
+      "predio": "Residencial Jardins",
+      "endereco": "R. Oscar Freire, 90",
+      "regiao": "Oeste",
+      "tipoPredio": "RESIDENCIAL",
+      "cliente": "Cond. Jardins",
+      "modelo": "Gen2 Flex",
+      "unicoDoPredio": true
+    },
+    {
+      "id": "EL-640",
+      "predio": "Centro Empresarial Leste",
+      "endereco": "Av. Aricanduva, 5000",
+      "regiao": "Leste",
+      "tipoPredio": "COMERCIAL",
+      "cliente": "CEL Participações",
+      "modelo": "Gen2 Life",
+      "unicoDoPredio": false
+    },
+    {
+      "id": "EL-750",
+      "predio": "Edifício Horizonte",
+      "endereco": "R. Vergueiro, 2100",
+      "regiao": "Sul",
+      "tipoPredio": "RESIDENCIAL",
+      "cliente": "Cond. Horizonte",
+      "modelo": "Gen2 Flex",
+      "unicoDoPredio": true
+    }
+  ],
+  "tecnicos": [
+    {
+      "id": "T1",
+      "nome": "Carlos Mendes",
+      "regiao": "Centro",
+      "especialidades": [
+        "PASSAGEIRO_PRESO",
+        "FALHA_TECNICA",
+        "PORTA"
+      ],
+      "ativo": true
+    },
+    {
+      "id": "T2",
+      "nome": "Juliana Rocha",
+      "regiao": "Oeste",
+      "especialidades": [
+        "FALHA_TECNICA",
+        "ENERGIA",
+        "RUIDO"
+      ],
+      "ativo": true
+    },
+    {
+      "id": "T3",
+      "nome": "Rafael Souza",
+      "regiao": "Sul",
+      "especialidades": [
+        "PASSAGEIRO_PRESO",
+        "PORTA",
+        "SOLICITACAO"
+      ],
+      "ativo": true
+    },
+    {
+      "id": "T4",
+      "nome": "Fernanda Lima",
+      "regiao": "Leste",
+      "especialidades": [
+        "ENERGIA",
+        "FALHA_TECNICA",
+        "RUIDO"
+      ],
+      "ativo": true
+    },
+    {
+      "id": "T5",
+      "nome": "Bruno Alves",
+      "regiao": "Centro",
+      "especialidades": [
+        "RUIDO",
+        "SOLICITACAO",
+        "ENERGIA"
+      ],
+      "ativo": true
+    }
+  ],
+  "ocorrencias": [
+    {
+      "id": 1001,
+      "elevadorId": "EL-311",
+      "tipo": "PORTA",
+      "descricao": "Porta reabrindo sozinha",
+      "solicitante": "Central 0800",
+      "elevadorParado": true,
+      "score": 43,
+      "nivel": "MEDIA",
+      "motivos": [
+        "Problema na porta (+20)",
+        "Elevador parado (+15)",
+        "Prédio: Comercial (+8)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1793135326018,
+      "iniciadaEm": 1793139060771,
+      "resolvidaEm": 1793145656049,
+      "solucao": "Sensor de porta calibrado e trilho limpo.",
+      "historico": [
+        {
+          "em": 1793135326018,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1793135506018,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1793139060771,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1793145656049,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1002,
+      "elevadorId": "EL-310",
+      "tipo": "PORTA",
+      "descricao": "Porta reabrindo sozinha",
+      "solicitante": "Gerente predial",
+      "elevadorParado": false,
+      "score": 28,
+      "nivel": "MEDIA",
+      "motivos": [
+        "Problema na porta (+20)",
+        "Prédio: Comercial (+8)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1793182426018,
+      "iniciadaEm": 1793183570354,
+      "resolvidaEm": 1793198173132,
+      "solucao": "Sensor de porta calibrado e trilho limpo.",
+      "historico": [
+        {
+          "em": 1793182426018,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1793182606018,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1793183570354,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1793198173132,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1003,
+      "elevadorId": "EL-530",
+      "tipo": "FALHA_TECNICA",
+      "descricao": "Desligamento repentino durante a subida",
+      "solicitante": "Central 0800",
+      "elevadorParado": false,
+      "score": 45,
+      "nivel": "ALTA",
+      "motivos": [
+        "Falha técnica (+30)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1793203126018,
+      "iniciadaEm": 1793205516604,
+      "resolvidaEm": 1793209952958,
+      "solucao": "Placa de controle reiniciada e sensor de nivelamento substituído.",
+      "historico": [
+        {
+          "em": 1793203126018,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1793203306018,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1793205516604,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1793209952958,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1004,
+      "elevadorId": "EL-530",
+      "tipo": "FALHA_TECNICA",
+      "descricao": "Elevador parou com erro no painel",
+      "solicitante": "Gerente predial",
+      "elevadorParado": true,
+      "score": 60,
+      "nivel": "ALTA",
+      "motivos": [
+        "Falha técnica (+30)",
+        "Elevador parado (+15)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1793284448240,
+      "iniciadaEm": 1793285941620,
+      "resolvidaEm": 1793290107176,
+      "solucao": "Placa de controle reiniciada e sensor de nivelamento substituído.",
+      "historico": [
+        {
+          "em": 1793284448240,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1793284628240,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1793285941620,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1793290107176,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1005,
+      "elevadorId": "EL-311",
+      "tipo": "PASSAGEIRO_PRESO",
+      "descricao": "Criança e responsável presos na cabine",
+      "solicitante": "App do cliente",
+      "elevadorParado": true,
+      "score": 83,
+      "nivel": "CRITICA",
+      "motivos": [
+        "Passageiro preso (+60)",
+        "Elevador parado (+15)",
+        "Prédio: Comercial (+8)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1793332781574,
+      "iniciadaEm": 1793334260031,
+      "resolvidaEm": 1793337250552,
+      "solucao": "Resgate realizado com segurança; freio de emergência reajustado.",
+      "historico": [
+        {
+          "em": 1793332781574,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1793332961574,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1793334260031,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1793337250552,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1006,
+      "elevadorId": "EL-420",
+      "tipo": "FALHA_TECNICA",
+      "descricao": "Cabine não nivela no andar",
+      "solicitante": "Síndico",
+      "elevadorParado": false,
+      "score": 40,
+      "nivel": "MEDIA",
+      "motivos": [
+        "Falha técnica (+30)",
+        "Prédio: Shopping (+10)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T3",
+      "abertaEm": 1793443092685,
+      "iniciadaEm": 1793444463873,
+      "resolvidaEm": 1793461161095,
+      "solucao": "Placa de controle reiniciada e sensor de nivelamento substituído.",
+      "historico": [
+        {
+          "em": 1793443092685,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1793443272685,
+          "texto": "Atribuída a Rafael Souza"
+        },
+        {
+          "em": 1793444463873,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1793461161095,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1007,
+      "elevadorId": "EL-420",
+      "tipo": "PORTA",
+      "descricao": "Porta não fecha completamente",
+      "solicitante": "Zelador",
+      "elevadorParado": false,
+      "score": 30,
+      "nivel": "MEDIA",
+      "motivos": [
+        "Problema na porta (+20)",
+        "Prédio: Shopping (+10)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T3",
+      "abertaEm": 1793544726018,
+      "iniciadaEm": 1793548308827,
+      "resolvidaEm": 1793564292438,
+      "solucao": "Sensor de porta calibrado e trilho limpo.",
+      "historico": [
+        {
+          "em": 1793544726018,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1793544906018,
+          "texto": "Atribuída a Rafael Souza"
+        },
+        {
+          "em": 1793548308827,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1793564292438,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1008,
+      "elevadorId": "EL-310",
+      "tipo": "FALHA_TECNICA",
+      "descricao": "Elevador parou com erro no painel",
+      "solicitante": "Síndico",
+      "elevadorParado": true,
+      "score": 53,
+      "nivel": "ALTA",
+      "motivos": [
+        "Falha técnica (+30)",
+        "Elevador parado (+15)",
+        "Prédio: Comercial (+8)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1793659626018,
+      "iniciadaEm": 1793662874243,
+      "resolvidaEm": 1793665734035,
+      "solucao": "Placa de controle reiniciada e sensor de nivelamento substituído.",
+      "historico": [
+        {
+          "em": 1793659626018,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1793659806018,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1793662874243,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1793665734035,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1009,
+      "elevadorId": "EL-310",
+      "tipo": "PORTA",
+      "descricao": "Porta reabrindo sozinha",
+      "solicitante": "Síndico",
+      "elevadorParado": false,
+      "score": 36,
+      "nivel": "MEDIA",
+      "motivos": [
+        "Problema na porta (+20)",
+        "Prédio: Comercial (+8)",
+        "2 ocorrências em 30 dias (+8)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1793875770463,
+      "iniciadaEm": 1793879158303,
+      "resolvidaEm": 1793901094322,
+      "solucao": "Sensor de porta calibrado e trilho limpo.",
+      "historico": [
+        {
+          "em": 1793875770463,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1793875950463,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1793879158303,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1793901094322,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1010,
+      "elevadorId": "EL-310",
+      "tipo": "ENERGIA",
+      "descricao": "Queda de energia no prédio, elevador inoperante",
+      "solicitante": "Gerente predial",
+      "elevadorParado": true,
+      "score": 48,
+      "nivel": "ALTA",
+      "motivos": [
+        "Interrupção de energia (+25)",
+        "Elevador parado (+15)",
+        "Prédio: Comercial (+8)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1793877392685,
+      "iniciadaEm": 1793880786960,
+      "resolvidaEm": 1793886358696,
+      "solucao": "Energia restabelecida pela concessionária; testes de segurança ok.",
+      "historico": [
+        {
+          "em": 1793877392685,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1793877572685,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1793880786960,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1793886358696,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1011,
+      "elevadorId": "EL-640",
+      "tipo": "PORTA",
+      "descricao": "Porta não fecha completamente",
+      "solicitante": "Síndico",
+      "elevadorParado": false,
+      "score": 28,
+      "nivel": "MEDIA",
+      "motivos": [
+        "Problema na porta (+20)",
+        "Prédio: Comercial (+8)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T4",
+      "abertaEm": 1794075614907,
+      "iniciadaEm": 1794076056666,
+      "resolvidaEm": 1794086638425,
+      "solucao": "Sensor de porta calibrado e trilho limpo.",
+      "historico": [
+        {
+          "em": 1794075614907,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1794075794907,
+          "texto": "Atribuída a Fernanda Lima"
+        },
+        {
+          "em": 1794076056666,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1794086638425,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1012,
+      "elevadorId": "EL-311",
+      "tipo": "FALHA_TECNICA",
+      "descricao": "Desligamento repentino durante a subida",
+      "solicitante": "Central 0800",
+      "elevadorParado": false,
+      "score": 38,
+      "nivel": "MEDIA",
+      "motivos": [
+        "Falha técnica (+30)",
+        "Prédio: Comercial (+8)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1794170126018,
+      "iniciadaEm": 1794173256882,
+      "resolvidaEm": 1794175228826,
+      "solucao": "Placa de controle reiniciada e sensor de nivelamento substituído.",
+      "historico": [
+        {
+          "em": 1794170126018,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1794170306018,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1794173256882,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1794175228826,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1013,
+      "elevadorId": "EL-421",
+      "tipo": "ENERGIA",
+      "descricao": "Queda de energia no prédio, elevador inoperante",
+      "solicitante": "Gerente predial",
+      "elevadorParado": true,
+      "score": 50,
+      "nivel": "ALTA",
+      "motivos": [
+        "Interrupção de energia (+25)",
+        "Elevador parado (+15)",
+        "Prédio: Shopping (+10)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T3",
+      "abertaEm": 1794304070463,
+      "iniciadaEm": 1794304377685,
+      "resolvidaEm": 1794312030636,
+      "solucao": "Energia restabelecida pela concessionária; testes de segurança ok.",
+      "historico": [
+        {
+          "em": 1794304070463,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1794304250463,
+          "texto": "Atribuída a Rafael Souza"
+        },
+        {
+          "em": 1794304377685,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1794312030636,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1014,
+      "elevadorId": "EL-640",
+      "tipo": "FALHA_TECNICA",
+      "descricao": "Cabine não nivela no andar",
+      "solicitante": "Zelador",
+      "elevadorParado": false,
+      "score": 38,
+      "nivel": "MEDIA",
+      "motivos": [
+        "Falha técnica (+30)",
+        "Prédio: Comercial (+8)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T4",
+      "abertaEm": 1794358792685,
+      "iniciadaEm": 1794359850401,
+      "resolvidaEm": 1794378916790,
+      "solucao": "Placa de controle reiniciada e sensor de nivelamento substituído.",
+      "historico": [
+        {
+          "em": 1794358792685,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1794358972685,
+          "texto": "Atribuída a Fernanda Lima"
+        },
+        {
+          "em": 1794359850401,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1794378916790,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1015,
+      "elevadorId": "EL-205",
+      "tipo": "ENERGIA",
+      "descricao": "Oscilação de energia, elevador reiniciando",
+      "solicitante": "Zelador",
+      "elevadorParado": true,
+      "score": 55,
+      "nivel": "ALTA",
+      "motivos": [
+        "Interrupção de energia (+25)",
+        "Elevador parado (+15)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T5",
+      "abertaEm": 1794432814907,
+      "iniciadaEm": 1794436082206,
+      "resolvidaEm": 1794441209914,
+      "solucao": "Energia restabelecida pela concessionária; testes de segurança ok.",
+      "historico": [
+        {
+          "em": 1794432814907,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1794432994907,
+          "texto": "Atribuída a Bruno Alves"
+        },
+        {
+          "em": 1794436082206,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1794441209914,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1016,
+      "elevadorId": "EL-205",
+      "tipo": "ENERGIA",
+      "descricao": "Queda de energia no prédio, elevador inoperante",
+      "solicitante": "Central 0800",
+      "elevadorParado": true,
+      "score": 55,
+      "nivel": "ALTA",
+      "motivos": [
+        "Interrupção de energia (+25)",
+        "Elevador parado (+15)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T1",
+      "abertaEm": 1794570748240,
+      "iniciadaEm": 1794572190632,
+      "resolvidaEm": 1794578524799,
+      "solucao": "Energia restabelecida pela concessionária; testes de segurança ok.",
+      "historico": [
+        {
+          "em": 1794570748240,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1794570928240,
+          "texto": "Atribuída a Carlos Mendes"
+        },
+        {
+          "em": 1794572190632,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1794578524799,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1017,
+      "elevadorId": "EL-102",
+      "tipo": "FALHA_TECNICA",
+      "descricao": "Desligamento repentino durante a subida",
+      "solicitante": "Portaria",
+      "elevadorParado": false,
+      "score": 45,
+      "nivel": "ALTA",
+      "motivos": [
+        "Falha técnica (+30)",
+        "Prédio: Hospital (+15)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T1",
+      "abertaEm": 1794609026018,
+      "iniciadaEm": 1794609572299,
+      "resolvidaEm": 1794614265216,
+      "solucao": "Placa de controle reiniciada e sensor de nivelamento substituído.",
+      "historico": [
+        {
+          "em": 1794609026018,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1794609206018,
+          "texto": "Atribuída a Carlos Mendes"
+        },
+        {
+          "em": 1794609572299,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1794614265216,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1018,
+      "elevadorId": "EL-530",
+      "tipo": "RUIDO",
+      "descricao": "Vibração forte na descida",
+      "solicitante": "Zelador",
+      "elevadorParado": false,
+      "score": 27,
+      "nivel": "MEDIA",
+      "motivos": [
+        "Ruído / vibração anormal (+12)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1794680492685,
+      "iniciadaEm": 1794681161929,
+      "resolvidaEm": 1794685947485,
+      "solucao": "Guias lubrificadas e rolete desgastado trocado.",
+      "historico": [
+        {
+          "em": 1794680492685,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1794680672685,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1794681161929,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1794685947485,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1019,
+      "elevadorId": "EL-205",
+      "tipo": "PASSAGEIRO_PRESO",
+      "descricao": "2 pessoas presas entre o 4º e 5º andar",
+      "solicitante": "Portaria",
+      "elevadorParado": true,
+      "score": 98,
+      "nivel": "CRITICA",
+      "motivos": [
+        "Passageiro preso (+60)",
+        "Elevador parado (+15)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)",
+        "2 ocorrências em 30 dias (+8)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T1",
+      "abertaEm": 1794699426018,
+      "iniciadaEm": 1794701595246,
+      "resolvidaEm": 1794703735790,
+      "solucao": "Resgate realizado com segurança; freio de emergência reajustado.",
+      "historico": [
+        {
+          "em": 1794699426018,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1794699606018,
+          "texto": "Atribuída a Carlos Mendes"
+        },
+        {
+          "em": 1794701595246,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1794703735790,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1020,
+      "elevadorId": "EL-420",
+      "tipo": "FALHA_TECNICA",
+      "descricao": "Cabine não nivela no andar",
+      "solicitante": "Gerente predial",
+      "elevadorParado": true,
+      "score": 55,
+      "nivel": "ALTA",
+      "motivos": [
+        "Falha técnica (+30)",
+        "Elevador parado (+15)",
+        "Prédio: Shopping (+10)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T3",
+      "abertaEm": 1794731914907,
+      "iniciadaEm": 1794734286805,
+      "resolvidaEm": 1794736429027,
+      "solucao": "Placa de controle reiniciada e sensor de nivelamento substituído.",
+      "historico": [
+        {
+          "em": 1794731914907,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1794732094907,
+          "texto": "Atribuída a Rafael Souza"
+        },
+        {
+          "em": 1794734286805,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1794736429027,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1021,
+      "elevadorId": "EL-530",
+      "tipo": "ENERGIA",
+      "descricao": "Oscilação de energia, elevador reiniciando",
+      "solicitante": "Central 0800",
+      "elevadorParado": true,
+      "score": 55,
+      "nivel": "ALTA",
+      "motivos": [
+        "Interrupção de energia (+25)",
+        "Elevador parado (+15)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1794870903796,
+      "iniciadaEm": 1794874740416,
+      "resolvidaEm": 1794879090763,
+      "solucao": "Energia restabelecida pela concessionária; testes de segurança ok.",
+      "historico": [
+        {
+          "em": 1794870903796,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1794871083796,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1794874740416,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1794879090763,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1022,
+      "elevadorId": "EL-310",
+      "tipo": "PORTA",
+      "descricao": "Porta não fecha completamente",
+      "solicitante": "Síndico",
+      "elevadorParado": false,
+      "score": 40,
+      "nivel": "MEDIA",
+      "motivos": [
+        "Problema na porta (+20)",
+        "Prédio: Comercial (+8)",
+        "3 ocorrências em 30 dias (+12)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1795000826018,
+      "iniciadaEm": 1795001378132,
+      "resolvidaEm": 1795014427576,
+      "solucao": "Sensor de porta calibrado e trilho limpo.",
+      "historico": [
+        {
+          "em": 1795000826018,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795001006018,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1795001378132,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1795014427576,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1023,
+      "elevadorId": "EL-420",
+      "tipo": "RUIDO",
+      "descricao": "Ruído metálico ao passar pelo 3º andar",
+      "solicitante": "Central 0800",
+      "elevadorParado": false,
+      "score": 22,
+      "nivel": "BAIXA",
+      "motivos": [
+        "Ruído / vibração anormal (+12)",
+        "Prédio: Shopping (+10)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T3",
+      "abertaEm": 1795056192685,
+      "iniciadaEm": 1795059098457,
+      "resolvidaEm": 1795070753179,
+      "solucao": "Guias lubrificadas e rolete desgastado trocado.",
+      "historico": [
+        {
+          "em": 1795056192685,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795056372685,
+          "texto": "Atribuída a Rafael Souza"
+        },
+        {
+          "em": 1795059098457,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1795070753179,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1024,
+      "elevadorId": "EL-420",
+      "tipo": "PASSAGEIRO_PRESO",
+      "descricao": "Criança e responsável presos na cabine",
+      "solicitante": "Portaria",
+      "elevadorParado": true,
+      "score": 97,
+      "nivel": "CRITICA",
+      "motivos": [
+        "Passageiro preso (+60)",
+        "Elevador parado (+15)",
+        "Prédio: Shopping (+10)",
+        "3 ocorrências em 30 dias (+12)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T3",
+      "abertaEm": 1795151737129,
+      "iniciadaEm": 1795154500370,
+      "resolvidaEm": 1795155822534,
+      "solucao": "Resgate realizado com segurança; freio de emergência reajustado.",
+      "historico": [
+        {
+          "em": 1795151737129,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795151917129,
+          "texto": "Atribuída a Rafael Souza"
+        },
+        {
+          "em": 1795154500370,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1795155822534,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1025,
+      "elevadorId": "EL-205",
+      "tipo": "FALHA_TECNICA",
+      "descricao": "Elevador parou com erro no painel",
+      "solicitante": "Gerente predial",
+      "elevadorParado": true,
+      "score": 60,
+      "nivel": "ALTA",
+      "motivos": [
+        "Falha técnica (+30)",
+        "Elevador parado (+15)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T1",
+      "abertaEm": 1795407437129,
+      "iniciadaEm": 1795410703209,
+      "resolvidaEm": 1795414617758,
+      "solucao": "Placa de controle reiniciada e sensor de nivelamento substituído.",
+      "historico": [
+        {
+          "em": 1795407437129,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795407617129,
+          "texto": "Atribuída a Carlos Mendes"
+        },
+        {
+          "em": 1795410703209,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1795414617758,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1026,
+      "elevadorId": "EL-310",
+      "tipo": "PORTA",
+      "descricao": "Porta não fecha completamente",
+      "solicitante": "Gerente predial",
+      "elevadorParado": true,
+      "score": 59,
+      "nivel": "ALTA",
+      "motivos": [
+        "Problema na porta (+20)",
+        "Elevador parado (+15)",
+        "Prédio: Comercial (+8)",
+        "5 ocorrências em 30 dias (+16)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1795412159352,
+      "iniciadaEm": 1795415951281,
+      "resolvidaEm": 1795424634406,
+      "solucao": "Sensor de porta calibrado e trilho limpo.",
+      "historico": [
+        {
+          "em": 1795412159352,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795412339352,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1795415951281,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1795424634406,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1027,
+      "elevadorId": "EL-750",
+      "tipo": "PORTA",
+      "descricao": "Porta reabrindo sozinha",
+      "solicitante": "Zelador",
+      "elevadorParado": true,
+      "score": 50,
+      "nivel": "ALTA",
+      "motivos": [
+        "Problema na porta (+20)",
+        "Elevador parado (+15)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T3",
+      "abertaEm": 1795442214907,
+      "iniciadaEm": 1795445541944,
+      "resolvidaEm": 1795453414479,
+      "solucao": "Sensor de porta calibrado e trilho limpo.",
+      "historico": [
+        {
+          "em": 1795442214907,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795442394907,
+          "texto": "Atribuída a Rafael Souza"
+        },
+        {
+          "em": 1795445541944,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1795453414479,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1028,
+      "elevadorId": "EL-205",
+      "tipo": "RUIDO",
+      "descricao": "Ruído metálico ao passar pelo 3º andar",
+      "solicitante": "App do cliente",
+      "elevadorParado": true,
+      "score": 58,
+      "nivel": "ALTA",
+      "motivos": [
+        "Ruído / vibração anormal (+12)",
+        "Elevador parado (+15)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)",
+        "4 ocorrências em 30 dias (+16)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T1",
+      "abertaEm": 1795445470463,
+      "iniciadaEm": 1795448736497,
+      "resolvidaEm": 1795451682191,
+      "solucao": "Guias lubrificadas e rolete desgastado trocado.",
+      "historico": [
+        {
+          "em": 1795445470463,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795445650463,
+          "texto": "Atribuída a Carlos Mendes"
+        },
+        {
+          "em": 1795448736497,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1795451682191,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1029,
+      "elevadorId": "EL-310",
+      "tipo": "RUIDO",
+      "descricao": "Ruído metálico ao passar pelo 3º andar",
+      "solicitante": "Gerente predial",
+      "elevadorParado": true,
+      "score": 47,
+      "nivel": "ALTA",
+      "motivos": [
+        "Ruído / vibração anormal (+12)",
+        "Elevador parado (+15)",
+        "Prédio: Comercial (+8)",
+        "3 ocorrências em 30 dias (+12)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1795518226018,
+      "iniciadaEm": 1795520276188,
+      "resolvidaEm": 1795528727855,
+      "solucao": "Guias lubrificadas e rolete desgastado trocado.",
+      "historico": [
+        {
+          "em": 1795518226018,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795518406018,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1795520276188,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1795528727855,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1030,
+      "elevadorId": "EL-205",
+      "tipo": "PORTA",
+      "descricao": "Porta não fecha completamente",
+      "solicitante": "Portaria",
+      "elevadorParado": false,
+      "score": 47,
+      "nivel": "ALTA",
+      "motivos": [
+        "Problema na porta (+20)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)",
+        "3 ocorrências em 30 dias (+12)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T5",
+      "abertaEm": 1795533926018,
+      "iniciadaEm": 1795537512716,
+      "resolvidaEm": 1795544265320,
+      "solucao": "Sensor de porta calibrado e trilho limpo.",
+      "historico": [
+        {
+          "em": 1795533926018,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795534106018,
+          "texto": "Atribuída a Bruno Alves"
+        },
+        {
+          "em": 1795537512716,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1795544265320,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1031,
+      "elevadorId": "EL-420",
+      "tipo": "FALHA_TECNICA",
+      "descricao": "Cabine não nivela no andar",
+      "solicitante": "Zelador",
+      "elevadorParado": false,
+      "score": 56,
+      "nivel": "ALTA",
+      "motivos": [
+        "Falha técnica (+30)",
+        "Prédio: Shopping (+10)",
+        "5 ocorrências em 30 dias (+16)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T3",
+      "abertaEm": 1795556526018,
+      "iniciadaEm": 1795559664660,
+      "resolvidaEm": 1795561546639,
+      "solucao": "Placa de controle reiniciada e sensor de nivelamento substituído.",
+      "historico": [
+        {
+          "em": 1795556526018,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795556706018,
+          "texto": "Atribuída a Rafael Souza"
+        },
+        {
+          "em": 1795559664660,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1795561546639,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1032,
+      "elevadorId": "EL-310",
+      "tipo": "FALHA_TECNICA",
+      "descricao": "Elevador parou com erro no painel",
+      "solicitante": "Síndico",
+      "elevadorParado": false,
+      "score": 38,
+      "nivel": "MEDIA",
+      "motivos": [
+        "Falha técnica (+30)",
+        "Prédio: Comercial (+8)"
+      ],
+      "status": "RESOLVIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1795558514907,
+      "iniciadaEm": 1795559122083,
+      "resolvidaEm": 1795577746342,
+      "solucao": "Placa de controle reiniciada e sensor de nivelamento substituído.",
+      "historico": [
+        {
+          "em": 1795558514907,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795558694907,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1795559122083,
+          "texto": "Técnico iniciou o atendimento"
+        },
+        {
+          "em": 1795577746342,
+          "texto": "Ocorrência resolvida"
+        }
+      ]
+    },
+    {
+      "id": 1033,
+      "elevadorId": "EL-310",
+      "tipo": "SOLICITACAO",
+      "descricao": "Pedido de orçamento de modernização",
+      "solicitante": "Central 0800",
+      "elevadorParado": true,
+      "score": 28,
+      "nivel": "MEDIA",
+      "motivos": [
+        "Solicitação do cliente (+5)",
+        "Elevador parado (+15)",
+        "Prédio: Comercial (+8)"
+      ],
+      "status": "ABERTA",
+      "tecnicoId": null,
+      "abertaEm": 1795672054166,
+      "iniciadaEm": null,
+      "resolvidaEm": null,
+      "solucao": "",
+      "historico": [
+        {
+          "em": 1795672054166,
+          "texto": "Ocorrência registrada"
+        }
+      ]
+    },
+    {
+      "id": 1034,
+      "elevadorId": "EL-420",
+      "tipo": "PASSAGEIRO_PRESO",
+      "descricao": "Passageira presa, cabine parada no térreo",
+      "solicitante": "Central 0800",
+      "elevadorParado": true,
+      "score": 85,
+      "nivel": "CRITICA",
+      "motivos": [
+        "Passageiro preso (+60)",
+        "Elevador parado (+15)",
+        "Prédio: Shopping (+10)"
+      ],
+      "status": "ABERTA",
+      "tecnicoId": null,
+      "abertaEm": 1795674187648,
+      "iniciadaEm": null,
+      "resolvidaEm": null,
+      "solucao": "",
+      "historico": [
+        {
+          "em": 1795674187648,
+          "texto": "Ocorrência registrada"
+        }
+      ]
+    },
+    {
+      "id": 1035,
+      "elevadorId": "EL-311",
+      "tipo": "PASSAGEIRO_PRESO",
+      "descricao": "2 pessoas presas entre o 4º e 5º andar",
+      "solicitante": "App do cliente",
+      "elevadorParado": true,
+      "score": 83,
+      "nivel": "CRITICA",
+      "motivos": [
+        "Passageiro preso (+60)",
+        "Elevador parado (+15)",
+        "Prédio: Comercial (+8)"
+      ],
+      "status": "EM_ATENDIMENTO",
+      "tecnicoId": "T2",
+      "abertaEm": 1795677776833,
+      "iniciadaEm": 1795680276123,
+      "resolvidaEm": null,
+      "solucao": "",
+      "historico": [
+        {
+          "em": 1795677776833,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795677956833,
+          "texto": "Atribuída a Juliana Rocha"
+        },
+        {
+          "em": 1795680276123,
+          "texto": "Técnico iniciou o atendimento"
+        }
+      ]
+    },
+    {
+      "id": 1036,
+      "elevadorId": "EL-750",
+      "tipo": "PORTA",
+      "descricao": "Porta não fecha completamente",
+      "solicitante": "Portaria",
+      "elevadorParado": true,
+      "score": 50,
+      "nivel": "ALTA",
+      "motivos": [
+        "Problema na porta (+20)",
+        "Elevador parado (+15)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)"
+      ],
+      "status": "EM_ATENDIMENTO",
+      "tecnicoId": "T3",
+      "abertaEm": 1795678599648,
+      "iniciadaEm": 1795682059170,
+      "resolvidaEm": null,
+      "solucao": "",
+      "historico": [
+        {
+          "em": 1795678599648,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795678779648,
+          "texto": "Atribuída a Rafael Souza"
+        },
+        {
+          "em": 1795682059170,
+          "texto": "Técnico iniciou o atendimento"
+        }
+      ]
+    },
+    {
+      "id": 1037,
+      "elevadorId": "EL-310",
+      "tipo": "SOLICITACAO",
+      "descricao": "Cliente solicita revisão preventiva",
+      "solicitante": "Zelador",
+      "elevadorParado": false,
+      "score": 13,
+      "nivel": "BAIXA",
+      "motivos": [
+        "Solicitação do cliente (+5)",
+        "Prédio: Comercial (+8)"
+      ],
+      "status": "ABERTA",
+      "tecnicoId": null,
+      "abertaEm": 1795681930759,
+      "iniciadaEm": null,
+      "resolvidaEm": null,
+      "solucao": "",
+      "historico": [
+        {
+          "em": 1795681930759,
+          "texto": "Ocorrência registrada"
+        }
+      ]
+    },
+    {
+      "id": 1038,
+      "elevadorId": "EL-750",
+      "tipo": "FALHA_TECNICA",
+      "descricao": "Elevador parou com erro no painel",
+      "solicitante": "Central 0800",
+      "elevadorParado": false,
+      "score": 45,
+      "nivel": "ALTA",
+      "motivos": [
+        "Falha técnica (+30)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)"
+      ],
+      "status": "ABERTA",
+      "tecnicoId": null,
+      "abertaEm": 1795684208092,
+      "iniciadaEm": null,
+      "resolvidaEm": null,
+      "solucao": "",
+      "historico": [
+        {
+          "em": 1795684208092,
+          "texto": "Ocorrência registrada"
+        }
+      ]
+    },
+    {
+      "id": 1039,
+      "elevadorId": "EL-750",
+      "tipo": "PORTA",
+      "descricao": "Porta reabrindo sozinha",
+      "solicitante": "Portaria",
+      "elevadorParado": true,
+      "score": 58,
+      "nivel": "ALTA",
+      "motivos": [
+        "Problema na porta (+20)",
+        "Elevador parado (+15)",
+        "Prédio: Residencial (+5)",
+        "Único elevador do prédio (+10)",
+        "2 ocorrências em 30 dias (+8)"
+      ],
+      "status": "ATRIBUIDA",
+      "tecnicoId": "T3",
+      "abertaEm": 1795698360240,
+      "iniciadaEm": null,
+      "resolvidaEm": null,
+      "solucao": "",
+      "historico": [
+        {
+          "em": 1795698360240,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795698540240,
+          "texto": "Atribuída a Rafael Souza"
+        }
+      ]
+    },
+    {
+      "id": 1040,
+      "elevadorId": "EL-311",
+      "tipo": "PORTA",
+      "descricao": "Porta não fecha completamente",
+      "solicitante": "Gerente predial",
+      "elevadorParado": false,
+      "score": 28,
+      "nivel": "MEDIA",
+      "motivos": [
+        "Problema na porta (+20)",
+        "Prédio: Comercial (+8)"
+      ],
+      "status": "ATRIBUIDA",
+      "tecnicoId": "T2",
+      "abertaEm": 1795699162463,
+      "iniciadaEm": null,
+      "resolvidaEm": null,
+      "solucao": "",
+      "historico": [
+        {
+          "em": 1795699162463,
+          "texto": "Ocorrência registrada"
+        },
+        {
+          "em": 1795699342463,
+          "texto": "Atribuída a Juliana Rocha"
+        }
+      ]
+    }
+  ]
+}
