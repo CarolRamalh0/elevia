@@ -4,9 +4,7 @@ MVP desenvolvido para o Challenge FIAP 2026 – OTIS (Engenharia de Software, 1�
 
 Ferramenta para registrar, classificar, priorizar, despachar e analisar ocorrências em elevadores (falhas técnicas, interrupções de energia, passageiros presos e solicitações de clientes).
 
-Integrantes
-
-Time Elevia
+Integrantes do Time Elevia
 
 Ana Carolina Ramalho de Matos – RM 571219
 Guilherme Cunha Romano – RM 569301
@@ -45,32 +43,8 @@ Bootstrap 5 + Bootstrap Icons (layout responsivo)
 JavaScript (regras de negócio em src/data/regras.js)
 localStorage (base de dados estruturada no navegador; já vem com dados de exemplo)
 Python (módulo de análise com POO e manipulação de arquivos em analise-python/)
-Como rodar localmente
-bash
-npm install
-npm run dev
-
-Abra o endereço que aparecer no terminal (normalmente http://localhost:5173).
-
-Deploy
 
 O projeto está publicado na Netlify: https://eleviaiot.netlify.app
-
-Configuração usada:
-
-Build command: npm run build
-Publish directory: dist
-
-A cada push na branch principal do GitHub, a Netlify publica a nova versão automaticamente.
-
-Módulo Python (relatório)
-No Painel de gestão, clique em Exportar base (isso baixa o arquivo ocorrencias.json).
-Rode o script:
-bash
-cd analise-python
-python relatorio.py ocorrencias.json
-
-O script gera relatorio_ocorrencias.txt e elevadores_criticos.csv (este abre no Excel).
 
 Estrutura
 src/
