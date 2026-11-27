@@ -11,7 +11,7 @@ Ferramenta para **registrar, classificar, priorizar, despachar e analisar** ocor
 - Guilherme Cunha Romano – RM 569301
 - Marco de Paula Ferreira Junior – RM 574015
 
-**Deploy:** https://SEU-PROJETO.vercel.app
+**Deploy:** https://eleviaiot.netlify.app
 **Vídeo pitch:** https://youtube.com/...
 
 ## Funcionalidades
